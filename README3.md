@@ -9,4 +9,14 @@
 
 2. Revised HTML - [link](https://youtu.be/HcOc7P5BMi4?si=SmGi1x_6tva0oSDn)</br>
 
-    
+## Day-2
+
+1. Revised CSS - [link](https://youtu.be/K1naz9wBwKU?si=LSdKIwtFFiTE6kpQ)</br>
+
+2. Studied JavaScript - </br>
+   [link](https://youtu.be/Hr5iLG7sUa0?si=4roqh52NCFW8oDz_)</br>
+   [link](https://youtu.be/cvoLc3deAdQ?si=pRTymj2qyo_z7MBm)</br>
+   [link](https://youtu.be/-GoKoR6aLcY?si=NtvMbu6TBcTjb0aL)</br>
+   [link](https://youtu.be/yY0bKZNYmJs?si=Q6c8o0a0JpcwWFLk)</br>
+
+ 
