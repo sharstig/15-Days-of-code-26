@@ -27,4 +27,19 @@
    iii. [link](https://youtu.be/N9el4APFtAo?si=vZz6UqC0Gl6gHVZE)</br>
    iv. [link](https://youtu.be/giP2uXMlv4c?si=1WsKrm2G6bM2Rlt1)</br>
 
+## Day-4
+
+1. LeetCode Contest solved 2 questions</br>
+   Q.1 code - [link](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/submissions/2215827816)</br>
+   Q.2 code - [link](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/submissions/2215868419)</br>
+
+2. Studied JavaScript - </br>
+   i. [link](https://youtu.be/suMvZWjjKbo?si=PB3Ox0vntoycKepa)</br>
+   ii. [link](https://youtu.be/7gwc-1czolw?si=NpFMg3E5xvW7zdz7)</br>
+   iii. [link](https://youtu.be/7gwc-1czolw?si=3FCdKUAS-cbBeJ5w)</br>
+   iv. [link](https://youtu.be/_KqpeDc47Ro?si=tVfbtkGKLQqQtTKn)</br>
+
+3. LeetCode-</br>
+   Q.1 code - [link](https://leetcode.com/problems/replace-all-digits-with-characters/submissions/2216169597)</br>
+   Q.2 code - [link](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/submissions/2216250028)</br>
  
