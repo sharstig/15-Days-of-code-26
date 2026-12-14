@@ -42,4 +42,23 @@
 3. LeetCode-</br>
    Q.1 code - [link](https://leetcode.com/problems/replace-all-digits-with-characters/submissions/2216169597)</br>
    Q.2 code - [link](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/submissions/2216250028)</br>
- 
+
+## Day-5
+
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/tGLCuoumaGY?si=f8Q8nRGKX5olHlTQ)</br>
+   ii. [link](https://youtu.be/cejBux2gtEE?si=hCr98seTqLcsmtVj)</br>
+   iii. [link](https://youtu.be/m6azhgyCi-k?si=gVB56G99pXfAbFhY)</br>
+   iv. [link](https://youtu.be/vVYOHmqQDCU?si=3mlsTKhX8hk4CEDz)</br>
+   v. [link](https://youtu.be/4lb2pXWWXJI?si=yO21JwFrEwCP0eor)</br>
+
+2. LeetCode-</br>
+   Q.1 code - [link](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/submissions/2216939335)</br>
+
+3. CodeForces Contest solved 2 questions</br>
+   Q.1 code - [link](https://codeforces.com/contest/2293/submission/402128198)</br>
+   Q.2 code - [link](https://codeforces.com/contest/2293/submission/402163263)</br>
+
+
+
+
