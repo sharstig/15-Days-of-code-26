@@ -59,6 +59,16 @@
    Q.1 code - [link](https://codeforces.com/contest/2293/submission/402128198)</br>
    Q.2 code - [link](https://codeforces.com/contest/2293/submission/402163263)</br>
 
+## Day-6
+
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/AViTh83k-IE?si=cIN9zuwP0QHkGLdq)</br>
+   ii. [link](https://youtu.be/Bn56WahG_t0?si=zXPZfgO12nFgQs_4)</br>
+   iii. [link](https://youtu.be/t7ZHPhgdA4U?si=so3NKolFrjWOpeol)</br>
+   iv. [link](https://youtu.be/cHHU0jXfjKY?si=i_wsHMx4bIVYTMHB)</br>
+   v. [link](https://youtu.be/eWwge2YpHhc?si=M8m5TcoSZARw8p5N)</br>
+
+
 
 
 
