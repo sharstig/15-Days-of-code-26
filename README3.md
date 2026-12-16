@@ -68,6 +68,25 @@
    iv. [link](https://youtu.be/cHHU0jXfjKY?si=i_wsHMx4bIVYTMHB)</br>
    v. [link](https://youtu.be/eWwge2YpHhc?si=M8m5TcoSZARw8p5N)</br>
 
+## Day-7
+
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/9ksqBa8_txM?si=XreJBD9VaO6nOEri)</br>
+   ii. [link](https://youtu.be/GAIbn16Iytc?si=ACezacgekGadurOj)</br>
+   iii. [link](https://youtu.be/ByhtOgF6uYM?si=3YIk0TXsCbqMNifi)</br>
+   
+2. LeetCode-</br>
+   Q.1 code - [link](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/submissions/2218459392)</br>
+   Q.2 code - [link](https://leetcode.com/problems/kth-missing-positive-number/submissions/2218589886)</br>
+
+3. CodeChef Contest solved 3 questions</br>
+   Q.1 code - [link](https://www.codechef.com/viewsolution/1410079913)</br>
+   Q.2 code - [link](https://www.codechef.com/viewsolution/1410089520)</br>
+   Q.3 code - [link](https://www.codechef.com/viewsolution/1410106982)</br>
+
+
+
+
 
 
 
