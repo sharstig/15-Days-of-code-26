@@ -88,6 +88,13 @@
 
 1. Studied JavaScript - [link](https://youtu.be/0P_YvC6Gg0c?si=ef9_Wi38mZk7zP68)</br>
 
+## Day-9
+
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/Y1cpFsXrEgY?si=eDvVzBQ_6Xj4Trje)</br>
+   ii. [link](https://youtu.be/w3Q55-l47P0?si=44xiPnPul3Em9q5Q)</br>
+   iii. [link](https://youtu.be/M0YImBHQsWU?si=Hnyq5SuCPWArlFh7)</br>
+   
 
 
 
