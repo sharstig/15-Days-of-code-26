@@ -84,6 +84,10 @@
    Q.2 code - [link](https://www.codechef.com/viewsolution/1410089520)</br>
    Q.3 code - [link](https://www.codechef.com/viewsolution/1410106982)</br>
 
+## Day-8
+
+1. Studied JavaScript - [link](https://youtu.be/0P_YvC6Gg0c?si=ef9_Wi38mZk7zP68)</br>
+
 
 
 
