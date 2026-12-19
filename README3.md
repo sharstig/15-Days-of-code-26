@@ -94,6 +94,14 @@
    i. [link](https://youtu.be/Y1cpFsXrEgY?si=eDvVzBQ_6Xj4Trje)</br>
    ii. [link](https://youtu.be/w3Q55-l47P0?si=44xiPnPul3Em9q5Q)</br>
    iii. [link](https://youtu.be/M0YImBHQsWU?si=Hnyq5SuCPWArlFh7)</br>
+
+## Day-10
+
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/9MfwYoWKKVE?si=uEOt1CcbTRqyX40w)</br>
+   ii. [link](https://youtu.be/DcjNkHtDj8A?si=ROWR2dO9UWIJBYGt)</br>
+
+   
    
 
 
