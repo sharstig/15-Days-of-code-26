@@ -101,7 +101,13 @@
    i. [link](https://youtu.be/9MfwYoWKKVE?si=uEOt1CcbTRqyX40w)</br>
    ii. [link](https://youtu.be/DcjNkHtDj8A?si=ROWR2dO9UWIJBYGt)</br>
 
-   
+## Day-11
+
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/Ab6K57WjWTE?si=1zbqEEzQUAwRhB9E)</br>
+   ii. [link](https://youtu.be/xAvTgCsCHLs?si=PSQpD1yEUd8Op9DP)</br>
+   iii. [link](https://youtu.be/VQlY-X_eeTE?si=B42xJftaY_4zKcyv)</br>
+
    
 
 
