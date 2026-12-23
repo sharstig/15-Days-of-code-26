@@ -124,7 +124,17 @@
    Q.2 code - [link](https://codeforces.com/contest/2304/submission/403236295)</br>
    Q.3 code - [link](https://codeforces.com/contest/2304/submission/403257012)</br>
 
+## Day-14
 
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/NJwRQgsu1Q8?si=d4qUCiX4yoxPPdz9)</br>
+   ii. [link](https://youtu.be/Rive84an6Lc?si=LNf0YSv4fSpACVLn)</br>
+   
+3. CodeChef Contest solved 3 questions</br>
+   Q.1 code - [link](https://www.codechef.com/viewsolution/1413105351)</br>
+   Q.2 code - [link](https://www.codechef.com/viewsolution/1413124640)</br>
+   Q.3 code - [link](https://www.codechef.com/viewsolution/1413204610)</br>
+   Q.4 code - [link](https://www.codechef.com/viewsolution/1413181449)</br>
 
 
 
