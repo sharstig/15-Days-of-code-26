@@ -115,8 +115,14 @@
    ii. [link](https://youtu.be/zgt5oTD3rRc?si=obcp1SIz1ScIketq)</br>
    iii. [link](https://youtu.be/efrW5-IYoCU?si=Rf0VW5kHZ4Q6se4B)</br>
 
+## Day-13
 
-   
+1. Studied JavaScript - [link](https://youtu.be/pDPAcYdSse8?si=IK-h4NMOpTOoWgyA)</br>
+
+3. CodeForces Contest solved 3 questions</br>
+   Q.1 code - [link](https://codeforces.com/contest/2304/submission/403221057)</br>
+   Q.2 code - [link](https://codeforces.com/contest/2304/submission/403236295)</br>
+   Q.3 code - [link](https://codeforces.com/contest/2304/submission/403257012)</br>
 
 
 
