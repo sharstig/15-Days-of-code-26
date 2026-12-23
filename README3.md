@@ -108,6 +108,14 @@
    ii. [link](https://youtu.be/xAvTgCsCHLs?si=PSQpD1yEUd8Op9DP)</br>
    iii. [link](https://youtu.be/VQlY-X_eeTE?si=B42xJftaY_4zKcyv)</br>
 
+## Day-12
+
+1. Studied JavaScript - </br>
+   i. [link](https://youtu.be/_ALUMTa8BAE?si=owgZMnei9i89wfIO)</br>
+   ii. [link](https://youtu.be/zgt5oTD3rRc?si=obcp1SIz1ScIketq)</br>
+   iii. [link](https://youtu.be/efrW5-IYoCU?si=Rf0VW5kHZ4Q6se4B)</br>
+
+
    
 
 
